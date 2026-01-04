@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="height: 80px; color: #ffeba7; text-decoration: #eb2632 underline;">Web Based Multi-Media Player</h1>
+    <h1 style="background-image: url('Gemini_Generated_Image_ec6wbxec6wbxec6w.png'); background-size: cover; background-repeat: no-repeat; background-position: center;">My Favorite Music &#127925</h1>
+    <div class="audio-container">
+        <div class="child-audio">
+            <h4>I Wanna Be Yours - Arctic Monkeys</h4>
+            <audio src="Arctic_Monkeys_-_i_wanna_be_yours_but_it_hits_at_the_end_nightcorebot_(mp3.pm).mp3" controls></audio>
+        </div>
+        <div class="child-audio">
+            <h4>Night Changes - One Direction</h4>
+            <audio src="One_Direction_-_Night_Changes_Live_Version_(mp3.pm).mp3" controls></audio>
+        </div>
+        <div class="child-audio">
+            <h4>Strawberries and Cigarettes - Troy Sivan</h4>
+            <audio src="troy_sivan_-_strawberries_and_cigarettes_(mp3.pm).mp3" controls></audio>
+        </div>
+        <div class="child-audio">
+            <h4>Zootopia 2</h4>
+            <audio src="Zoo_From_Zootopia_2.mp3" controls></audio>
+        </div>
+    </div>
+    
+    <h1 class="movie-title">My Favorite Movie Trailers &#127909;</h1>
+    <div class="movie-container">
+        <div class="child-movie">
+            <h3 style="color: #430f58;">Wednesday - Season 2</h3>
+            <video src="videoplayback.mp4" poster="wednesday.png" controls height="300px" width="600px" autoplay loop></video>
+            <p><strong>Description :</strong>Wednesday Season 2 continues Wednesday Addams journey at Nevermore Academy with darker mysteries, supernatural dangers, evolving friendships, family secrets, sharper wit, emotional growth, and higher stakes throughout her investigation arc finale.</p>
+        </div>
+        <div class="child-movie">
+            <h3 style="color: #ff0000;">Stranger Things - Season 5</h3>
+            <video src="stranger_things.mp4" poster="strangerthings.png" controls height="300px" width="600px" autoplay loop></video>
+            <p><strong>Description :</strong>Stranger Things Season 5 concludes the saga in Hawkins, uniting friends against the Upside Down, resolving long mysteries, emotional sacrifices, powerful friendships, and determining Eleven’s fate in an epic finale.</p>
+        </div>
+        <div class="child-movie">
+            <h3 style="color: #118a7e;">No One Will Save You</h3>
+            <video src="no_one_will_save_you.mp4" poster="maxresdefault.png" height="300px" width="600px" controls autoplay loop></video>
+            <p><strong>Description :</strong>No One Will Save You is a tense sci-fi thriller where a reclusive woman faces alien invasions alone, surviving through silence, fear, resilience, clever tactics, and psychological endurance against odds.</p>
+        </div>
+        <div class="child-movie">
+            <h3 style="color: #402a23;">One Piece - Season 2</h3>
+            <video src="one_piece.mp4" poster="one-piece-netflix-2560x1440-12664.png" height="300px" width="600px" controls loop></video>
+            <p><strong>Description :</strong>One Piece Season 2 continues Luffy’s pirate journey, expanding the Straw Hat crew, exploring new islands, facing powerful enemies, deepening friendships, epic battles, dreams, freedom, and adventure across vast seas.</p>
+        </div>
+    </div>
+</body>
+<style>
+    body {
+        background-color: #000;
+    }
+* {
+   font-family: "Poppins", sans-serif;
+}
+h1 {
+    height: 160px;
+    text-align: right;
+    display: flex;
+    align-items: right;
+    justify-content: center;
+    color: #102770;
+    padding: 20px 0 20px 0;
+}
+.audio-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.child-audio {
+    background-color: #393e46;
+    background-image: url('https://img.freepik.com/free-photo/vinyl-player-vinyl-record-generative-ai_169016-29043.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    border-radius: 20px;
+}
+h4 {
+  color: #eb2632;
+  text-shadow: 0 0 10px #000;  
+}
+.movie-title {
+    display: flex;
+    justify-content: center;
+    height: 552px;
+    color: #000; 
+    background-image:url('character_head.webp'); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center;
+    color: #000;
+    text-align: right;
+    border-radius: 0 0 0 40%;
+
+}
+.movie-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.child-movie {
+    background-color: #d5def5;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    transition: box-shadow 0.4s ease;
+}
+
+.child-movie:hover {
+    transform: translateY(-2px) ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+    color: #ff7e67;
+}
+p{
+    text-align: left;
+    padding: 30px;
+}
+video {
+    padding: 10px;
+    background-color: #000;
+}
+</style>
+</html>
